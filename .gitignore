@@ -1,0 +1,22 @@
+# Runtime outputs and personal media library (never commit)
+raw/
+mp4/
+originals/
+*.mkv
+*.mkv.bonus
+*.mp4
+*.jpg
+*.jpeg
+*.png
+*.nfo
+*.csv
+*.log
+*.txt
+!requirements.txt
+catalog.html
+live-rip.json
+live-encode.json
+config.json
+__pycache__/
+*.pyc
+.venv/

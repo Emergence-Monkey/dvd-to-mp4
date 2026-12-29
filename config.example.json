@@ -1,0 +1,9 @@
+{
+  "root_dir": "",
+  "makemkv_path": "C:\\Program Files (x86)\\MakeMKV\\makemkvcon64.exe",
+  "min_feature_seconds": 2400,
+  "tts_command": "",
+  "tts_args_prefix": [],
+  "llm_endpoint": "",
+  "llm_model": ""
+}
